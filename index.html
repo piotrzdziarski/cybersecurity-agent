@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CyberEkspert – czat</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app" id="app">
+  <aside class="side">
+    <h1>Czaty</h1>
+    <input class="search" id="q" placeholder="Szukaj tematu" aria-label="Szukaj tematu">
+    <div class="list" id="list"></div>
+  </aside>
+  <section class="main">
+    <header class="head">
+      <button class="back" id="back" aria-label="Wróć do listy">‹</button>
+      <div class="av sm" id="hav"></div>
+      <div class="t"><b id="htitle"></b><small id="hsub">Active now</small></div>
+    </header>
+    <div class="msgs" id="msgs" aria-live="polite"></div>
+    <div class="warn">To demo edukacyjne. Nie wklejaj prawdziwych haseł ani danych.</div>
+    <div class="bar">
+      <textarea id="in" rows="1" placeholder="Napisz wiadomość" aria-label="Wiadomość"></textarea>
+      <button class="send" id="send" aria-label="Wyślij" disabled>
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M2 21l21-9L2 3v7l15 2-15 2z"/></svg>
+      </button>
+    </div>
+  </section>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
